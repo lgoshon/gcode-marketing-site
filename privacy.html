@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The GCODE Nonprofit Systems — Privacy Policy</title>
+<meta name="description" content="Privacy Policy for The GCODE Nonprofit Systems web platform and mobile app.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<style>
+*, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+:root {
+  --navy: #0F1B2D;
+  --navy-light: #1a2d47;
+  --teal: #0D9488;
+  --teal-light: #14b8a6;
+  --teal-dark: #0a7c72;
+  --coral: #F97066;
+  --amber: #F59E0B;
+  --purple: #8B5CF6;
+  --blue: #3B82F6;
+  --pink: #EC4899;
+  --green: #10B981;
+  --sky: #06B6D4;
+  --white: #FFFFFF;
+  --off-white: #F8FAFC;
+  --gray-100: #F1F5F9;
+  --gray-200: #E2E8F0;
+  --gray-500: #64748B;
+  --gray-700: #334155;
+  --gradient-1: linear-gradient(135deg, #0D9488, #3B82F6);
+  --gradient-2: linear-gradient(135deg, #F97066, #F59E0B);
+  --gradient-3: linear-gradient(135deg, #8B5CF6, #EC4899);
+  --gradient-hero: linear-gradient(135deg, #0F1B2D 0%, #1a3a5c 50%, #0D9488 100%);
+}
+body { font-family: 'Inter', -apple-system, sans-serif; color: var(--navy); background: var(--white); overflow-x: hidden; line-height: 1.6; }
+
+/* ── TOP BAR ── */
+.top-bar {
+  background: var(--navy);
+  color: var(--white);
+  padding: 0 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 56px;
+  position: relative;
+  z-index: 200;
+}
+.top-bar-logo {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.2rem;
+  font-weight: 800;
+  color: var(--white);
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+  padding: 6px 10px;
+  margin-left: -10px;
+  border-radius: 8px;
+  transition: background 0.2s;
+}
+.top-bar-logo:hover { background: rgba(255,255,255,0.12); }
+.top-bar-logo:focus-visible { outline: 2px solid var(--teal-light); outline-offset: 2px; }
+.top-bar-logo img { height: 26px; width: auto; display: block; border-radius: 5px; }
+.top-bar-logo span { color: var(--teal-light); }
+.top-bar-links {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.top-bar-link {
+  color: rgba(255,255,255,0.8);
+  text-decoration: none;
+  font-size: 0.85rem;
+  font-weight: 500;
+  padding: 8px 14px;
+  border-radius: 8px;
+  transition: all 0.2s ease;
+}
+.top-bar-link:hover { color: var(--white); background: rgba(255,255,255,0.1); }
+.top-bar-link i { margin-right: 6px; font-size: 13px; }
+.login-btn {
+  background: var(--gradient-1);
+  color: var(--white) !important;
+  padding: 8px 22px;
+  border-radius: 100px;
+  font-weight: 700;
+  font-size: 0.85rem;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 14px rgba(13,148,136,0.3);
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+.login-btn:hover { transform: translateY(-1px); box-shadow: 0 6px 20px rgba(13,148,136,0.4); }
+
+/* ── HERO ── */
+.hero {
+  background: var(--gradient-hero);
+  color: var(--white);
+  padding: 70px 20px 60px;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+.hero::before {
+  content: '';
+  position: absolute; top: -50%; left: -50%; width: 200%; height: 200%;
+  background: radial-gradient(circle at 30% 50%, rgba(13,148,136,0.3) 0%, transparent 50%),
+              radial-gradient(circle at 70% 80%, rgba(249,112,102,0.2) 0%, transparent 40%);
+  animation: float 20s ease-in-out infinite;
+}
+@keyframes float {
+  0%, 100% { transform: translate(0, 0) rotate(0deg); }
+  33% { transform: translate(30px, -30px) rotate(1deg); }
+  66% { transform: translate(-20px, 20px) rotate(-1deg); }
+}
+.hero-content { position: relative; z-index: 1; max-width: 700px; margin: 0 auto; }
+.hero-badge {
+  display: inline-block;
+  background: rgba(255,255,255,0.15); backdrop-filter: blur(10px);
+  border: 1px solid rgba(255,255,255,0.2); border-radius: 100px;
+  padding: 8px 24px; font-size: 13px; font-weight: 600;
+  letter-spacing: 1px; text-transform: uppercase; margin-bottom: 24px; color: var(--teal-light);
+}
+.hero h1 { font-family: 'Playfair Display', serif; font-size: clamp(2rem, 4.5vw, 3.2rem); font-weight: 800; line-height: 1.1; margin-bottom: 16px; }
+.hero h1 span { color: var(--teal-light); }
+.hero p { font-size: 1.05rem; max-width: 560px; margin: 0 auto; opacity: 0.9; line-height: 1.7; }
+
+/* ── POLICY ── */
+.policy { max-width: 820px; margin: 0 auto; padding: 56px 20px 72px; }
+.policy .updated { color: var(--gray-500); font-size: 0.9rem; margin-bottom: 32px; }
+.policy section { margin-bottom: 32px; }
+.policy h2 { font-size: 1.3rem; font-weight: 700; margin-bottom: 10px; color: var(--navy); }
+.policy h3 { font-size: 1.05rem; font-weight: 600; margin: 16px 0 6px; color: var(--navy-light); }
+.policy p { color: var(--gray-700); margin-bottom: 8px; }
+.policy ul { padding-left: 22px; color: var(--gray-700); margin: 6px 0 8px; }
+.policy li { margin-bottom: 6px; }
+.policy a { color: var(--teal-dark); }
+
+/* ── RESPONSIVE ── */
+@media (max-width: 768px) {
+  .hero { padding: 50px 20px 40px; }
+  .top-bar-link.hide-mobile { display: none; }
+}
+</style>
+</head>
+<body>
+
+<!-- ══════ TOP BAR ══════ -->
+<header class="top-bar">
+  <a class="top-bar-logo" href="index.html" aria-label="The GCODE Nonprofit Systems — home">
+    <img src="gcode-logo.png" alt="" width="26" height="26">
+    The GCODE <span>Nonprofit Systems</span>
+  </a>
+  <div class="top-bar-links">
+    <a class="top-bar-link hide-mobile" href="index.html"><i class="fas fa-house"></i>Home</a>
+    <a class="top-bar-link hide-mobile" href="features.html"><i class="fas fa-th-large"></i>Features</a>
+    <a class="top-bar-link hide-mobile" href="index.html#pricing"><i class="fas fa-tag"></i>Pricing</a>
+    <a class="top-bar-link hide-mobile" href="our-story.html"><i class="fas fa-book-open"></i>Our Story</a>
+    <a class="top-bar-link hide-mobile" href="https://app.thegcodesystems.com/public-calendar"><i class="fas fa-calendar"></i>Events</a>
+    <a class="login-btn" href="https://app.thegcodesystems.com/login"><i class="fas fa-right-to-bracket"></i> Log In</a>
+  </div>
+</header>
+
+<!-- ══════ HERO ══════ -->
+<section class="hero">
+  <div class="hero-content">
+    <div class="hero-badge">Legal</div>
+    <h1>Privacy <span>Policy</span></h1>
+    <p>How we handle information in The GCODE Nonprofit Systems web platform and mobile app.</p>
+  </div>
+</section>
+
+<main class="policy">
+  <p class="updated">Last updated: December 18, 2026</p>
+
+  <section>
+    <h2>1. Introduction</h2>
+    <p>The GCODE Systems LTD ("GCODE," "we," "us," or "our") operates The GCODE Nonprofit Systems platform, including the web application and the GCODE Nonprofit Systems mobile app for iPhone and Android (together, the "Service"). We are committed to protecting the privacy of individuals whose information is processed through the Service. This Privacy Policy describes how we collect, use, store, and disclose information when you use the Service.</p>
+  </section>
+
+  <section>
+    <h2>2. Information We Collect</h2>
+    <h3>2a. Organization Account Information</h3>
+    <p>When your organization signs up for the Service, we collect contact information (name, email, phone), organization details (name, type, size), and billing information necessary to manage your subscription.</p>
+    <h3>2b. User Account Information</h3>
+    <p>For each user provisioned by your organization, we collect name, email address, role, and authentication credentials (hashed passwords, MFA configuration). Accounts are created by your organization's administrators; the mobile app does not offer public sign-up.</p>
+    <h3>2c. Client and Program Data</h3>
+    <p>Your organization enters client data, case notes, assessments, service records, and other program-related information into the Service. This data may include Protected Health Information (PHI) and other sensitive information, such as demographic details collected for HUD reporting. It is processed on behalf of your organization as a data processor. We do not access this data except as necessary to provide the Service.</p>
+    <h3>2d. Usage and Log Data</h3>
+    <p>We automatically collect information about how the Service is accessed and used, including IP addresses, browser or device type, pages visited, and timestamps. This data is used for security monitoring, audit logging, and service improvement.</p>
+  </section>
+
+  <section>
+    <h2>3. Mobile App Permissions</h2>
+    <p>The mobile app asks for the device permissions below only when you use the feature that needs them. You can turn any of them off in your device settings; the related feature will then stop working.</p>
+    <ul>
+      <li><strong>Location (while the app is in use):</strong> to verify your location when you clock in or out and for trip reports. The app does not track your location in the background.</li>
+      <li><strong>Camera:</strong> to take client profile photos, to photograph expense receipts, and to scan client check-in badges.</li>
+      <li><strong>Photo library:</strong> to choose client profile photos and expense receipts you already have on your device.</li>
+      <li><strong>Face ID, Touch ID or fingerprint:</strong> to unlock the app quickly. Your biometric data stays on your device and is never sent to us.</li>
+    </ul>
+    <p>The mobile app does not contain advertising, does not use an advertising identifier, and does not track you across other companies' apps or websites.</p>
+  </section>
+
+  <section>
+    <h2>4. How We Use Information</h2>
+    <p>We use collected information to:</p>
+    <ul>
+      <li>Provide, maintain, and improve the Service</li>
+      <li>Process billing and manage subscriptions</li>
+      <li>Communicate with you about your account and the Service</li>
+      <li>Detect, prevent, and address security incidents and fraud</li>
+      <li>Maintain HIPAA-required audit trails and access logs</li>
+      <li>Comply with legal obligations</li>
+    </ul>
+    <p>We do not use your information for advertising, and we do not sell it.</p>
+  </section>
+
+  <section>
+    <h2>5. Data Security and Encryption</h2>
+    <p>We implement robust security measures to protect your data:</p>
+    <ul>
+      <li><strong>Encryption at rest:</strong> All sensitive data is encrypted using AES-256-GCM with per-organization encryption keys. Each organization's data is encrypted with a unique key that only their organization controls.</li>
+      <li><strong>Encryption in transit:</strong> All data transmitted between your browser or device and our servers is encrypted using TLS 1.2 or higher.</li>
+      <li><strong>Access controls:</strong> Role-based access control (RBAC) ensures users can only access data appropriate for their role. Row-level security is enforced at the database level.</li>
+      <li><strong>Multi-factor authentication:</strong> MFA is available and can be required by organization administrators.</li>
+      <li><strong>Audit logging:</strong> All data access and modifications are logged for HIPAA compliance and security monitoring.</li>
+      <li><strong>Session management:</strong> Automatic session timeouts after 15 minutes of inactivity.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>6. Data Sharing and Disclosure</h2>
+    <p>We do not sell your data. We may share information only in the following circumstances:</p>
+    <ul>
+      <li><strong>Service providers:</strong> With trusted third-party providers who assist in operating the Service (e.g., cloud hosting, payment processing), under strict contractual obligations.</li>
+      <li><strong>Legal requirements:</strong> When required by law, subpoena, court order, or government regulation.</li>
+      <li><strong>Safety:</strong> When necessary to protect the rights, safety, or property of GCODE, our users, or the public.</li>
+      <li><strong>With your consent:</strong> When your organization has provided explicit authorization.</li>
+    </ul>
+    <h3>AI features</h3>
+    <p>When staff choose to use the AI Visit Assistant or AI Case Note Assistant, the notes they enter, and for case notes the names of clients on their caseload, are sent to Anthropic, PBC, our AI service provider, to draft case notes and service records. Staff review every draft before it is saved, and all AI use is logged.</p>
+  </section>
+
+  <section>
+    <h2>7. HIPAA and Protected Health Information</h2>
+    <p>For organizations subject to HIPAA, we enter into a Business Associate Agreement (BAA) that governs our handling of PHI. Under the BAA, we agree to:</p>
+    <ul>
+      <li>Use and disclose PHI only as permitted by the BAA and HIPAA</li>
+      <li>Implement appropriate safeguards to protect PHI</li>
+      <li>Report any security incidents or breaches promptly</li>
+      <li>Ensure subcontractors agree to the same restrictions</li>
+      <li>Make PHI available to individuals exercising their HIPAA rights</li>
+      <li>Return or destroy PHI upon termination of the agreement</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>8. Data Retention</h2>
+    <p>We retain your data for as long as your subscription is active. Upon termination, data is available for export for 90 days, after which it is securely deleted. Audit logs are retained for a minimum of 6 years to comply with HIPAA requirements. You may request early deletion by contacting us, subject to legal retention requirements.</p>
+  </section>
+
+  <section id="delete-account">
+    <h2>9. Deleting Your Account and Data</h2>
+    <p>Accounts in the Service are created and managed by your organization. To delete your account, ask your organization's administrator, or email us at <a href="mailto:info@thegcodesystems.com">info@thegcodesystems.com</a> from the address on your account and we will work with your organization to delete it. We delete account data except where we must keep it by law or under our agreement with your organization (for example, HIPAA audit logs, which are kept for at least 6 years).</p>
+    <p>If you are a client of an organization that uses the Service, please contact that organization directly about your records, as they are the data controller.</p>
+  </section>
+
+  <section>
+    <h2>10. Your Rights</h2>
+    <p>Depending on your jurisdiction, you may have the right to:</p>
+    <ul>
+      <li>Access the personal information we hold about you</li>
+      <li>Request correction of inaccurate information</li>
+      <li>Request deletion of your personal information</li>
+      <li>Export your data in a machine-readable format</li>
+      <li>Object to or restrict certain processing of your data</li>
+    </ul>
+    <p>To exercise these rights, contact us at <a href="mailto:info@thegcodesystems.com">info@thegcodesystems.com</a>. For client data entered by your organization, please contact your organization directly, as they are the data controller.</p>
+  </section>
+
+  <section>
+    <h2>11. Cookies and Tracking</h2>
+    <p>We use essential cookies for authentication and session management. We do not use third-party advertising cookies. Analytics cookies, if used, are anonymized and do not track individual users across sites.</p>
+  </section>
+
+  <section>
+    <h2>12. Children's Privacy</h2>
+    <p>The Service is not directed at children under 13. We do not knowingly collect personal information from children under 13 as direct users of the Service. Organizations serving youth populations are responsible for compliance with COPPA and applicable state laws regarding minors' data.</p>
+  </section>
+
+  <section>
+    <h2>13. Changes to This Policy</h2>
+    <p>We may update this Privacy Policy from time to time. We will notify you of material changes at least 30 days before they take effect by email or through the Service. The "Last updated" date at the top of this page indicates when the policy was last revised.</p>
+  </section>
+
+  <section>
+    <h2>14. Contact Us</h2>
+    <p>If you have questions or concerns about this Privacy Policy or our data practices, please contact us at:</p>
+    <p>The GCODE Systems LTD<br>Email: <a href="mailto:info@thegcodesystems.com">info@thegcodesystems.com</a></p>
+  </section>
+</main>
+
+<!-- ══════ FOOTER ══════ -->
+<footer style="background:var(--navy);color:var(--white);padding:44px 20px 30px;text-align:center;">
+  <div style="max-width:700px;margin:0 auto;">
+    <div style="font-family:'Playfair Display',serif;font-size:1.4rem;font-weight:800;margin-bottom:6px;">The G-CODE Systems</div>
+    <p style="font-size:0.85rem;opacity:0.6;margin-bottom:16px;">All-in-one nonprofit management platform</p>
+    <div style="display:flex;justify-content:center;gap:24px;flex-wrap:wrap;margin-bottom:16px;">
+      <a href="https://app.thegcodesystems.com/login" style="color:rgba(255,255,255,0.7);text-decoration:none;font-size:0.85rem;font-weight:500;" onmouseover="this.style.color='#14b8a6'" onmouseout="this.style.color='rgba(255,255,255,0.7)'"><i class="fas fa-right-to-bracket" style="margin-right:5px;"></i>Log In</a>
+      <a href="features.html" style="color:rgba(255,255,255,0.7);text-decoration:none;font-size:0.85rem;font-weight:500;" onmouseover="this.style.color='#14b8a6'" onmouseout="this.style.color='rgba(255,255,255,0.7)'"><i class="fas fa-th-large" style="margin-right:5px;"></i>Features</a>
+      <a href="https://app.thegcodesystems.com/public-calendar" style="color:rgba(255,255,255,0.7);text-decoration:none;font-size:0.85rem;font-weight:500;" onmouseover="this.style.color='#14b8a6'" onmouseout="this.style.color='rgba(255,255,255,0.7)'"><i class="fas fa-calendar" style="margin-right:5px;"></i>Events</a>
+      <a href="mailto:support@thegcodesystems.com" style="color:rgba(255,255,255,0.7);text-decoration:none;font-size:0.85rem;font-weight:500;" onmouseover="this.style.color='#14b8a6'" onmouseout="this.style.color='rgba(255,255,255,0.7)'"><i class="fas fa-envelope" style="margin-right:5px;"></i>Contact Us</a>
+    </div>
+    <p style="font-size:0.8rem;opacity:0.5;">support@thegcodesystems.com &bull; (303) 514-9722 &bull; thegcodesystems.com</p>
+    <p style="font-size:0.75rem;opacity:0.4;margin-top:12px;">&copy; 2026 The G-CODE Systems. All rights reserved.</p>
+  </div>
+</footer>
+
+</body>
+</html>
